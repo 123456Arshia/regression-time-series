@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regression-ts-study"
+version = "1.0.0"
+description = "Multiple regression diagnostics and conditional time-series prediction on 260 ordered observations"
+authors = [{name = "Arshia Taghavinejad"}]
+requires-python = ">=3.11,<3.14"
+readme = "README.md"
+dependencies = [
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "pandas==2.2.3",
+    "matplotlib==3.10.3",
+    "statsmodels==0.14.5",
+]
+
+[project.urls]
+Repository = "https://github.com/123456Arshia/regression-time-series"
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+notebooks = ["ipykernel>=6.29,<8", "nbclient>=0.10,<0.12", "nbformat>=5.10,<6", "jinja2>=3.1,<4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
