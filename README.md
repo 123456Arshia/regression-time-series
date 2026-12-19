@@ -2,6 +2,8 @@
 
 **Arshia Taghavinejad** · Amirkabir University of Technology · Regression coursework, February 2026
 
+[![Reproduce study](https://github.com/123456Arshia/regression-time-series/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/123456Arshia/regression-time-series/actions/workflows/reproduce.yml)
+
 [Regression report (PDF)](docs/regression-report.pdf) · [Methods and interpretation](docs/methods.md) · [Regression notebook](notebooks/01_regression.ipynb) · [Forecasting notebook](notebooks/02_forecasting.ipynb) · [Data](data/README.md)
 
 **How much does a series’ history add when five predictors are already available?** On the final 52 observations, modeling serial dependence alongside the predictors reduced root mean squared error (RMSE) from **1.57 to 1.54**. The improvement was small, varied with the fitting procedure and came from a single test window.
